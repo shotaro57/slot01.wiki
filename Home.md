@@ -24,7 +24,6 @@ slot01 $ git branch --delete [ブランチ名]
 強制的に消す場合は
 
 slot01 $ git  branch -D
-
 ```
 
 ・確認作業（※やらなくてもいい）
