@@ -2,6 +2,31 @@ Welcome to the slot01 wiki!
 
 ## gitでのプルリクエストまでの流れ
 
+・新しいブランチをつくる
+
+```
+slot01 $ git checkout master
+slot01 $ git pull
+slot01 $ git branch -b [ブランチ名]
+```
+
+・ブランチの移動
+
+```
+slot01 $ git checkout [ブランチ名]
+```
+
+・ブランチを消す
+
+```
+slot01 $ git branch --delete [ブランチ名]
+
+強制的に消す場合は
+
+slot01 $ git  branch -D
+
+```
+
 ・確認作業（※やらなくてもいい）
 
 ```
