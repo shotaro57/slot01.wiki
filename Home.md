@@ -20,9 +20,7 @@ slot01 $ git checkout [ブランチ名]
 
 ```
 slot01 $ git branch --delete [ブランチ名]
-
 強制的に消す場合は
-
 slot01 $ git  branch -D
 ```
 
